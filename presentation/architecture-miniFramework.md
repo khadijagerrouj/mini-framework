@@ -262,8 +262,6 @@ Ils permettent aussi de communiquer avec MySQL.
 | **Model / DAO** | Représente et manipule les données |
 | **Database** | Stocke les données dans MySQL |
 
-> Le routage GET et POST est géré dans le Controller. Il n’existe pas de classe Router indépendante.
-
 <!--
 Chaque couche possède une responsabilité.
 La View envoie une requête à l’API.
