@@ -29,6 +29,7 @@ class GenreService extends BaseService
                 'nom' => $genre['nom'],
                 'auteur' => $genre['auteur']
             ];
+            
         }
 
         return $result;
