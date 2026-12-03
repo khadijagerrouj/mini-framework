@@ -14,7 +14,24 @@ class GenreService extends BaseService
 
     public function listerGenres(): array
     {
-        return $this->genre->afficherTous();
+        return $this->getAll();
+    }
+
+    public function getAll(): array
+    {
+        $genres = $this->genre->afficherTous();
+
+        $result = [];
+
+        foreach ($genres as $genre) {
+            $result[] = [
+                'id' => $genre['id'],
+                'nom' => $genre['nom'],
+                'auteur' => $genre['auteur']
+            ];
+        }
+
+        return $result;
     }
 
     public function ajouterGenre(array $input): array
